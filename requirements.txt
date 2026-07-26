@@ -1,0 +1,48 @@
+# 2026 극지 빅데이터-AI 경진대회 — 분석 환경
+# Python 3.10+ 기준. 대회 규칙 제4항(개발 환경 및 주요 라이브러리 버전 기재)에 따라
+# 제출 시 `pip freeze > requirements.lock.txt` 로 고정 버전을 함께 낸다.
+
+# --- 핵심 ---
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+pyarrow>=16.0            # parquet
+pandera>=0.20            # 스키마 계약 — AI 심사자 대응
+
+# --- 시각화 ---
+matplotlib>=3.8
+cmocean>=4.0             # 해양·극지 전용 색상표 (도메인 리터러시 신호)
+
+# --- 통계·ML ---
+scikit-learn>=1.5
+umap-learn>=0.5          # 비지도 소스 분리
+hdbscan>=0.8
+lightgbm>=4.3            # 지도학습 대조군
+shap>=0.45               # 물리 특징 기여도
+statsmodels>=0.14        # Poisson/음이항 GLM (검출능력 offset)
+pymannkendall>=1.4       # Mann-Kendall + Theil-Sen 추세
+
+# --- 외부 데이터 접근 ---
+erddapy>=2.2             # NOAA PolarWatch (해빙 CDR, 무인증)
+requests>=2.32
+
+# --- Phase 2 (북극 원음, 8월) ---
+# 아래는 Phase 1에 불필요. 필요해질 때 설치한다.
+# mbari-pbp                # hybrid millidecade 처리 (docs.mbari.org/pbp)
+# pypam                    # github.com/lifewatch/pypam
+# soundfile
+# xarray>=2024.3
+# netCDF4
+# pygam                    # SPL ~ s(SIC) + s(wind)
+
+# --- 선택 ---
+# cdsapi>=0.7.7            # ERA5. ⚠️ 데이터셋별 이용약관 웹에서 수동 동의 필요
+# copernicusmarine         # 볼륨 쿼터 없음
+# earthaccess              # NSIDC/NASA. Earthdata Login 필요
+# cartopy>=0.23            # 극정사영 지도. 공간 분석이 실제로 필요할 때만
+#                          # ⚠️ 모든 플로팅 호출에 transform=ccrs.PlateCarree() 필수.
+#                          #    빠뜨리면 에러 없이 조용히 잘못 그린다.
+
+# --- 개발 ---
+jupyterlab>=4.2
+ruff>=0.5

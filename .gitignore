@@ -1,0 +1,21 @@
+# Never publish source, derived, or provenance data from this repository.
+data/
+figures/
+report/
+*.csv
+*.parquet
+*.provenance.json
+
+# Python environment and generated files.
+.venv/
+__pycache__/
+*.py[cod]
+.mplconfig/
+
+# Credentials and editor state.
+.env
+.netrc
+*.secret
+credentials.json
+.vscode/
+.idea/
