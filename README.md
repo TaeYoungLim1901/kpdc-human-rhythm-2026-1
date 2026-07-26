@@ -16,6 +16,13 @@ The analysis uses KPDC entry `KOPRI-KPDC-00003159` as its primary data source.
 Obtain data directly from KPDC and comply with its terms before running the pipeline.
 No dataset license is granted by this code repository.
 
+## Synchronization policy
+
+This is the canonical public code mirror for the project:
+https://github.com/TaeYoungLim1901/kpdc-human-rhythm-2026-1
+
+For each completed analysis stage, reviewed changes to analysis code and dependency manifests are synchronized here. KPDC source files, derived event-level data, provenance sidecars, reports, figures, and personal or internal materials remain only in the private project workspace.
+
 ## Pipeline
 
 1. `s0_ingest.py` validates the catalog and records quality-control flags.
